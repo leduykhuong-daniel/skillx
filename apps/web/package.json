@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "better-auth": "^1.2.0",
-    "drizzle-orm": "^0.41.0",
+    "drizzle-orm": "^0.45.2",
     "isbot": "^5.1.31",
     "lucide-react": "^0.468.0",
     "react": "^19.1.1",
